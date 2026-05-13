@@ -1,4 +1,4 @@
-# 😂 MERN Stack Jokes App
+#  MERN Stack Jokes App
 
 A professional MERN Stack jokes application built using **React.js**, **Vite**, **Node.js**, and **Express.js**.
 
