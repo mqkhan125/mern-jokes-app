@@ -1,17 +1,9 @@
-import { useState } from 'react'
+import JokesCard from "./Component/JokesCard"
 
-function App() {
-  const [jokes, setJoker] = useState([])
-
-
+const App = () => {
   return (
-    <>
-      <h1 className="bg-blue-300 text-white p-4 text-center text-xl font-bold shadow-md">
-        MERN Stack Jokes {jokes.length}
-      </h1>
-
-    </>
-  );
+    <JokesCard />
+  )
 }
 
 export default App
