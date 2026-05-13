@@ -30,7 +30,6 @@ const JokesCard = () => {
         </div>
       </header>
 
-      
       <main className="min-h-screen bg-[#f1f5f9] py-10 px-4">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {jokes.map((joke) => (
@@ -56,7 +55,7 @@ const JokesCard = () => {
                   {joke.content}
                 </p>
               </div>
-             
+
               <div className="flex flex-wrap gap-2 pt-4 border-t border-slate-100">
                 {joke.tags.map((tag, index) => (
                   <span
@@ -67,6 +66,9 @@ const JokesCard = () => {
                   </span>
                 ))}
               </div>
+              <span className="mt-2 text-xs text-slate-400">
+                Created At : {new Date(joke.createdAt).toLocaleString()}
+              </span>
             </div>
           ))}
         </div>
